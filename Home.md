@@ -4,7 +4,7 @@ an Android app that alarms you when you arrive a certain location that you speci
 
 ![](https://i.ibb.co/cCpBs7b/59638973-1950953125014863-6035188259364012032-n.jpg)
 
-> Copyright (C) [year] [fullname]
+> Copyright (C) [2019] [karim adly mahmoud]
 
 Everyone is permitted to copy and distribute verbatim or modified
 copies of this license document.
