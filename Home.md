@@ -8,7 +8,7 @@ an Android app that alarms you when you arrive a certain location that you speci
 /*
   > Copyright (C) [2019] [karim adly mahmoud]
 
- * Unauthorized copying of this file, via any medium is strictly prohibited
+ * Unauthorized copying or publishing or distributing of this project , via any medium is strictly prohibited
  * Proprietary and confidential
  * Written by Karim Adly <karimhekal@gmail.com>, April 2019
  */
